@@ -11,7 +11,8 @@ tags: [inicio]
 - [[Contexto del proyecto]] — la fuente de verdad del producto (antes: CONTEXTO)
 - [[Calendario]] — sprints, hitos y fechas
 - [[Equipo]] — quién es quién y quién hace qué
-- [[Recuperar el acceso a una cuenta]] — qué hacer si un usuario del piloto olvida su contraseña
+- [[Correo de Offero (SMTP)]] — cómo se configura el correo para recuperar la contraseña (D-15)
+- [[Recuperar el acceso a una cuenta]] — plan B manual si el correo de recuperación no llega
 
 ## Mapa
 | Carpeta | Qué hay |

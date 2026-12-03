@@ -1,12 +1,14 @@
 ---
 tags: [decision]
 id: D-14
-estado: Tomada
+estado: Reemplazada
 fecha: 2026-11-24
 ---
 # D-14 · Recuperar contraseñas a mano durante el piloto
 
-- **Estado:** Tomada (24 nov 2026) · OFF-063 (#175)
+> **Reemplazada el 3 dic 2026 por [[D-15 Recuperar la contraseña por correo con Gmail|D-15]]:** ahora la contraseña se recupera con un enlace por correo. El procedimiento manual de esta nota queda como plan B si el correo falla.
+
+- **Estado:** Reemplazada por D-15 (tomada el 24 nov 2026) · OFF-063 (#175)
 - **Decide:** Daniel, cubriendo a Diego (PO) mientras está incapacitado. La opción es la mínima que recomendaba el propio issue; Diego la puede cambiar cuando vuelva.
 - **Contexto:** No hay forma de recuperar una contraseña olvidada. El correo incluido en Supabase envía 2 correos por hora y solo a miembros de la organización ([[D-09 Correos de confirmación|D-09]]), así que el enlace normal de «olvidé mi contraseña» no les llegaría a los usuarios del piloto.
 - **Decisión:** Durante el piloto, un integrante del equipo restablece la contraseña a mano en offero-prod después de confirmar la identidad del usuario, le entrega una contraseña temporal por un canal privado y el usuario la cambia en `/perfil/contrasena`. El procedimiento está en [[Recuperar el acceso a una cuenta]].

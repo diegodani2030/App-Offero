@@ -17,5 +17,6 @@ fecha: 2026-10-29
   - Se pueden crear cuentas con correos falsos o ajenos.
   - Cualquier otro correo de Auth, como recuperar contraseña, tampoco llegaría a usuarios reales sin SMTP propio.
   - Revisar antes del uso real (Sprint 6); si hace falta, pasar a SMTP propio.
+  - **3 dic 2026:** el correo de recuperar contraseña ya sale por el SMTP de Gmail del proyecto ([[D-15 Recuperar la contraseña por correo con Gmail|D-15]]). «Confirm email» sigue desactivado: activarlo sería otra decisión.
 
 Volver a [[Registro de decisiones]]

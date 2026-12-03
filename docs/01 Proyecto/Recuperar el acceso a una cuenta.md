@@ -2,16 +2,16 @@
 tags: [proyecto, procedimiento, seguridad]
 responsable: Diego
 ---
-# Recuperar el acceso a una cuenta (piloto)
+# Recuperar el acceso a una cuenta (plan B manual)
 
-Procedimiento para cuando un usuario del piloto olvida su contraseña. Lo puede hacer **cualquier integrante con acceso al panel de offero-prod**, sin preguntarle a nadie. Decisión: [[D-14 Recuperar contraseñas a mano durante el piloto|D-14]] (OFF-063, #175).
+> **Desde el 3 dic 2026 la forma normal es el enlace por correo** ([[D-15 Recuperar la contraseña por correo con Gmail|D-15]]): en `/login`, «¿Olvidaste tu contraseña?». Configuración en [[Correo de Offero (SMTP)]]. Este procedimiento manual queda como **plan B**, para cuando el correo no llegue (falla del SMTP, límite de envíos o un correo que la persona ya no puede abrir).
+
+Procedimiento para cuando un usuario del piloto olvida su contraseña y el correo no le sirve. Lo puede hacer **cualquier integrante con acceso al panel de offero-prod**, sin preguntarle a nadie. Decisión original: [[D-14 Recuperar contraseñas a mano durante el piloto|D-14]] (OFF-063, #175).
 
 **Objetivo:** que el usuario vuelva a entrar **el mismo día** (máximo en menos de un día).
 
-> ¿Por qué a mano? El correo incluido en Supabase solo envía 2 correos por hora y solo a miembros de la organización ([[D-09 Correos de confirmación|D-09]]). El enlace «olvidé mi contraseña» no les llegaría a los usuarios reales. El flujo automático con SMTP propio queda como **P1** para después del núcleo.
-
 ## 1. El usuario escribe
-En `/login` dice: «¿Olvidaste tu contraseña? Escríbele al equipo de Offero por el mismo canal por el que te invitamos al piloto…». El mensaje llega a quien lleva el contacto con su empresa.
+Le escribe al equipo por el mismo canal por el que lo invitaron al piloto. El mensaje llega a quien lleva el contacto con su empresa.
 
 ## 2. Confirma que es esa persona (no te lo saltes)
 Restablecer la contraseña de alguien sin confirmar quién es le entrega la cuenta a cualquiera que la pida.
