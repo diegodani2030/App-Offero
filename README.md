@@ -64,6 +64,7 @@ Todo lo del usuario actual pasa por `src/services/auth.js`. No llames a `supabas
 - **Proteger una página:** escribe `await exigirUsuario()` en la **primera línea** de la página. Sin sesión, o con la cuenta suspendida, manda a `/login`. Para limitarla por rol pasa los roles permitidos: `await exigirUsuario(["provider"])`. Quien no tenga el rol vuelve a `/`. Ejemplo: `src/app/perfil/page.js`.
 - **Proteger una Server Action:** en la primera línea de la acción escribe `const usuario = await usuarioConPermiso(["provider"]); if (!usuario) return { error: "No tienes permiso." };`. Revisa la sesión, la suspensión y el rol, y devuelve un error en vez de redirigir para que el formulario lo muestre. Cada acción se revisa por sí sola, aunque la página ya esté protegida: una Server Action se puede llamar directamente, sin pasar por la página.
 - **En la base de datos:** las políticas RLS son la última defensa. Usa `is_admin()` y `get_my_role()` (ver [Funciones de ayuda](#funciones-de-ayuda)).
+- **Recuperar la contraseña:** `/recuperar` → correo → `/auth/confirm` → `/actualizar-contrasena` (D-15). El correo lo envía Supabase por SMTP; la configuración está en la nota `docs/01 Proyecto/Correo de Offero (SMTP).md`.
 
 Reglas:
 - Esconder un botón o un enlace **no** protege nada: cualquiera puede escribir la URL a mano. La revisión va en el servidor.

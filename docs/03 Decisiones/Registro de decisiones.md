@@ -3,7 +3,7 @@ tags: [decision]
 ---
 # Registro de decisiones
 
-Toda decisión que afecte a más de una persona tiene su nota (plantilla: «Decisión»). Siguiente número libre: **D-15**.
+Toda decisión que afecte a más de una persona tiene su nota (plantilla: «Decisión»). Siguiente número libre: **D-16**.
 
 | Decisión | Estado |
 |---|---|
@@ -20,4 +20,5 @@ Toda decisión que afecte a más de una persona tiene su nota (plantilla: «Deci
 | [[D-11 Contacto entre cliente y proveedor]] | Tomada |
 | [[D-12 Cache Components desactivado en el MVP]] | Tomada |
 | [[D-13 Varios negocios por proveedor y varias categorías por negocio]] | Tomada |
-| [[D-14 Recuperar contraseñas a mano durante el piloto]] | Tomada |
+| [[D-14 Recuperar contraseñas a mano durante el piloto]] | Reemplazada por D-15 |
+| [[D-15 Recuperar la contraseña por correo con Gmail]] | Tomada |
